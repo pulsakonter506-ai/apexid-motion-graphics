@@ -1,0 +1,23 @@
+APEXID AI OFFICE — PAKET SIAP DEPLOY
+
+Paket ini sudah mencakup:
+- Dashboard web mobile-first
+- PWA (bisa dipasang ke layar utama Android setelah di-deploy)
+- Backend Node.js
+- Alur 5 agent AI berurutan: APE, XID, REX, NOVA, ATLAS
+- Konfigurasi deploy Render melalui render.yaml
+
+Agar menjadi aplikasi online yang benar-benar memanggil AI, dua hal tetap wajib:
+1. Akun hosting Node.js milik pengguna.
+2. API key dari penyedia AI, dimasukkan melalui Environment/Secrets hosting (jangan dikirim di chat dan jangan dimasukkan ke HTML).
+
+Deploy melalui HP:
+1. Ekstrak ZIP.
+2. Unggah folder proyek ke repositori GitHub (bisa lewat browser Android).
+3. Buat Web Service di Render dari repositori tersebut.
+4. Tambahkan environment AI_API_KEY dengan API key milikmu secara privat.
+5. Deploy. Buka URL aplikasi dari Render.
+6. Di Chrome Android, buka menu ⋮ lalu pilih "Tambahkan ke layar utama" / "Install app".
+
+Status jujur:
+Tidak ada aplikasi yang bisa dipublikasikan ke akun hosting pengguna tanpa akses/otorisasi akun tersebut. File ini adalah paket deploy, belum merupakan URL online.
